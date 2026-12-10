@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" shape-rendering="crispEdges">
+  <g id="minecraft-grass-block">
+    <!-- Top Grass Face -->
+    <polygon points="16,3 29,10 16,17 3,10" fill="#5c8e32"/>
+    <polygon points="16,3 20,5 18,7 14,5" fill="#72a43e"/>
+    <polygon points="22,6 26,8 24,10 20,8" fill="#669637"/>
+    <polygon points="8,7 12,9 10,11 6,9" fill="#72a43e"/>
+    <polygon points="12,11 16,9 18,11 14,13" fill="#4d7b28"/>
+    <polygon points="16,13 20,11 22,13 18,15" fill="#669637"/>
+    <polygon points="18,8 22,10 20,12 16,10" fill="#7bb344"/>
+    <polygon points="10,10 14,12 12,14 8,12" fill="#4d7b28"/>
+    <polygon points="22,11 26,13 24,15 20,13" fill="#4d7b28"/>
+
+    <!-- Left Dirt Face -->
+    <polygon points="3,10 16,17 16,31 3,24" fill="#866043"/>
+    <polygon points="5,16 9,18 9,22 5,20" fill="#6c4d35"/>
+    <polygon points="11,20 15,22 15,26 11,24" fill="#573d28"/>
+    <polygon points="7,22 11,24 11,28 7,26" fill="#6c4d35"/>
+    <polygon points="3,20 5,21 5,25 3,24" fill="#573d28"/>
+    <polygon points="9,18 13,20 13,22 9,20" fill="#9c7352"/>
+    
+    <!-- Left Grass Overhang -->
+    <polygon points="3,10 16,17 16,21 14,20 14,22 12,21 12,23 10,22 8,22 8,19 6,20 6,17 4,18 4,16 3,15" fill="#4a7527"/>
+    <polygon points="5,13 9,15 9,18 7,17 5,18" fill="#5a8b30"/>
+    <polygon points="11,16 15,18 15,21 13,20 11,19" fill="#3d6120"/>
+
+    <!-- Right Dirt Face -->
+    <polygon points="16,17 29,10 29,24 16,31" fill="#6a4c35"/>
+    <polygon points="17,22 21,20 21,24 17,26" fill="#523a27"/>
+    <polygon points="23,18 27,16 27,20 23,22" fill="#402c1c"/>
+    <polygon points="21,25 25,23 25,27 21,29" fill="#523a27"/>
+    <polygon points="25,21 29,19 29,23 25,25" fill="#402c1c"/>
+    <polygon points="19,20 23,18 23,20 19,22" fill="#7d5a3f"/>
+
+    <!-- Right Grass Overhang -->
+    <polygon points="16,17 29,10 29,15 27,16 27,18 25,17 25,20 23,19 23,22 21,21 21,23 19,22 19,20 17,21 17,18 16,19" fill="#38581e"/>
+    <polygon points="17,18 21,16 21,19 19,21 17,21" fill="#486f26"/>
+    <polygon points="23,14 27,12 27,15 25,16 23,15" fill="#486f26"/>
+
+    <!-- Block Silhouette Outline -->
+    <polygon points="16,2 30,9 30,24 16,32 2,24 2,9" fill="none" stroke="#161814" stroke-width="1.2"/>
+  </g>
+</svg>
